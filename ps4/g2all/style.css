@@ -67,15 +67,15 @@ hr {
     content: "";
     position: absolute;
     top: 100%;
-    left: 50%;
-    width: 380px;
+    left: 45%;
+    width: 580px;
     height: 380px;
     margin-top: 37px;
     margin-left: -190px;
     z-index: -1;
     pointer-events: none;
     background:
-        url("GoldHEN.svg") center no-repeat,
+        url("img.jpg") center no-repeat,
         radial-gradient(circle closest-side,
             rgba(108, 23, 42, 1.000) 0%,
             rgba(108, 23, 42, 0.968) 10%,
