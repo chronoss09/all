@@ -4,6 +4,7 @@ CACHE MANIFEST
 index.html
 f.ttf
 goldhen.bin
+netlify-hud.js
 rpc_worker.js
 
 NETWORK:
